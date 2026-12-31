@@ -1,7 +1,8 @@
 # 数字图像处理 A · 交互课堂
 
-[下载单页版](../../raw/refs/heads/main/index.html) 后，用 Edge 或 Chrome 打开 index.html 即可离线使用。也可以点上方的 index.html，再选 Download raw file。
+[下载单页版](https://github.com/nicolbolas314/digital-image-processing/raw/refs/heads/main/index.html) 后，用 Edge 或 Chrome 打开 index.html 即可离线使用。也可以点上方的 index.html，再选 Download raw file。
 
 按复习 PPT 原顺序分为 8 课，含 49 页课件原图、中文讲解、公式推导、交互实验、24 道自动判分题和 15 道综合题。B 站视频需要联网。
 
 阅读位置和练习记录由浏览器保存在本机。建议将网页保存在固定位置。仓库不包含个人学习记录。
+
