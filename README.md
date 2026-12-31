@@ -1,5 +1,7 @@
 # 南京邮电大学人工智能专业数字图像处理课程期末重点
 
+**[进入在线课堂](https://nicolbolas314.github.io/digital-image-processing/)**　用浏览器直接打开，无需登录或下载。
+
 个人复习整理，依据《图像处理（双语）A》复习课件制作。考试范围以任课老师通知为准。
 
 [下载单页版](https://github.com/nicolbolas314/digital-image-processing/raw/refs/heads/main/index.html) 后，用 Edge 或 Chrome 打开 index.html 即可离线使用。也可以点上方的 index.html，再选 Download raw file。
