@@ -1,4 +1,4 @@
-# 南京邮电大学数字图像处理课程期末重点
+# njupt数字图像处理课程期末重点
 
 **[进入在线课堂](https://nicolbolas314.github.io/digital-image-processing/)**　用浏览器直接打开，无需登录或下载。
 
